@@ -29,18 +29,27 @@ To run this project, you need to have the following installed:
 Follow these steps to set up the **Video-Lecture-Generator** on your local machine:
 
 1. **Clone the Repository**:
-   ```bash
-   git clone https://github.com/praveenh001/VEDIO-LECTURE-GENERATOR.git
 
+   ```bash
+   git clone https://github.com/bh2619-k/EduVideoGen.git
+
+   ```
 
 2. **Install Dependencies**:
+
    ```bash
    pip install -r requirements.txt
 
+   ```
+
 3. **Ensure Node.js is Installed**:
+
    ```bash
    node -v
+
+   ```
 
 4. **Running the Application**:
    ```bash
    python app.py
+   ```
